@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Books</title>
+</head>
+<body>
+    <h1>Saved Books</h1>
+    <ul>
+        {% for book in books %}
+            <li>{{ book.title }} – {{ book.author }}</li>
+        {% empty %}
+            <li>No books yet.</li>
+        {% endfor %}
+    </ul>
+    <p><a href="{% url 'add-book' %}">Add a new book</a></p>
+</body>
+</html>
